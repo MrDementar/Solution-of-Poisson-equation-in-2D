@@ -1,6 +1,6 @@
 #include "pch.h" 
 #include "CppUnitTest.h"
-#include "../poisson.hpp" // Путь к файлу 
+#include "../poisson.hpp" 
 
 #include <cmath>
 #include <string>
