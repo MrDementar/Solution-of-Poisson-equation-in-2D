@@ -1,0 +1,17 @@
+"*.csv" 
+# Visual Studio и сборочный мусор
+.vs/
+x64/
+Debug/
+Release/
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.tlog
+*.idb
+*.suo
+*.vcxproj.user
+
+# Сгенерированные CSV (как мы обсуждали ранее)
+*.csv
